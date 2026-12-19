@@ -7,3 +7,5 @@ All notable changes to this project are documented here.
 - Initial documentation and repository housekeeping.
 
 Maintained by Tarık Eler — https://github.com/tarikelertarnak
+- Documentation review with co-author.
+
