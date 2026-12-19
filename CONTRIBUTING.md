@@ -14,3 +14,6 @@ Thanks for your interest in this project.
 - Run available tests before opening the pull request.
 
 Maintained by Tarık Eler — https://github.com/tarikelertarnak
+
+Bu dosya main dalında co-author katkısıyla güncellendi.
+
