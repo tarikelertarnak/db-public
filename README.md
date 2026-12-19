@@ -1,4 +1,9 @@
 # db-public
 
-Bu depo boş bırakılamaz; bu README, deponun her zaman geçerli kalması içindir.
-Dosyalar Tarnak Uploader uygulaması üzerinden yönetilir.
+Tarık Eler'in genel amaçlı veri deposu. İçerik Tarnak Uploader uygulaması üzerinden yönetilir.
+
+Bu depo her zaman geçerli kalması gereken bir README tutar; dosyalar uygulama tarafından eklenir/güncellenir.
+
+## Sahip
+
+**Tarık Eler** — [github.com/tarikelertarnak](https://github.com/tarikelertarnak)
